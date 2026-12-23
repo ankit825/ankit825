@@ -1,4 +1,4 @@
-<img src="profile.jpg" width="120" align="right" />
+
 
 ### Hi, I'm Ankit Solanki 👋
 **Full-Stack / Backend Developer — Node.js, TypeScript, React, AWS**
