@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/ankit825/ankit825/main/profile-photo.jpg" width="120" align="right" />
+<img src="https://raw.githubusercontent.com/ankit825/ankit825/profile-photo.jpg" width="120" align="right" />
 
 ### Hi, I'm Ankit Solanki 👋
 **Full-Stack / Backend Developer — Node.js, TypeScript, React, AWS**
