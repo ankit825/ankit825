@@ -23,4 +23,4 @@ Building customer self-service platforms end-to-end:
 
 ---
 
-📄 [Full Resume](#) · 💼 [LinkedIn](https://www.linkedin.com/in/ankit-solanki-278155206) · 📫 ankitsolanki2608@gmail.com
+📄 [Full CV](https://drive.google.com/file/d/11XwCszZ_Fywzu3hUXDodubF64WuTs3ot/view?usp=share_link) · 💼 [LinkedIn](https://www.linkedin.com/in/ankit-solanki-278155206) · 📫 ankitsolanki2608@gmail.com
