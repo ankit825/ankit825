@@ -6,7 +6,7 @@
 ---
 
 ### Experience
-**Full Stack Developer — Accenture Solutions Pvt. Ltd.** (Client: Comcast Business) | Aug 2022 – Present
+**Full Stack Developer — Accenture Solutions Pvt. Ltd.**  Aug 2022 – Present
 Building customer self-service platforms end-to-end:
 - React/TypeScript frontends + Node.js/Express backend-for-frontend services
 - Redis caching that cut latency ~50% and backend load ~40%
