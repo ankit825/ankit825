@@ -13,6 +13,19 @@ Building reliable web applications, backend services, and customer-focused produ
 
 ---
 
+## Impact at a glance
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h2>~50%</h2>reduction in upstream API load<br/><sub>Redis caching</sub></td>
+    <td align="center" width="25%"><h2>~60%</h2>faster initial page load<br/><sub>Application optimization</sub></td>
+    <td align="center" width="25%"><h2>5.2 → 3.1 MB</h2>smaller frontend bundle<br/><sub>Bundle optimization</sub></td>
+    <td align="center" width="25%"><h2>3.2 → ~1.2s</h2>improved Largest Contentful Paint<br/><sub>Web performance</sub></td>
+  </tr>
+</table>
+
+---
+
 ## About
 
 I'm a software engineer at **Accenture**, working on enterprise web applications and customer-facing digital experiences.
@@ -30,32 +43,33 @@ I enjoy working across the stack — from designing backend APIs and data flows 
 
 ## Technical Skills
 
-**Backend**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![REST APIs](https://img.shields.io/badge/-REST%20APIs-02569B?style=flat&logo=fastapi&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat&logo=redux&logoColor=white)
-
-**Databases & Caching**
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white)
-
-**Cloud & Delivery**
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-
-**Architecture & Practices**
-Microservices · API Integration · Authentication/Authorization · Event-Driven Systems · Unit Testing · Code Reviews · Performance Optimization
-
-**Currently Exploring**
-LLM · RAG · AI Application Development · Advanced System Design
+<table>
+  
+   <tr>
+  <td width="22%"><b>Backend</b></td>
+  <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts" alt="Node.js, NestJS, Express, TypeScript" /></td>
+</tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,js,redux" alt="React, JavaScript, Redux" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases & Caching</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,redis" alt="MongoDB, MySQL, Redis" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & Delivery</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,githubactions" alt="AWS, Docker, GitHub Actions" /></td>
+  </tr>
+  <tr>
+    <td><b>Architecture & Practices</b></td>
+    <td>Microservices · API Integration · Authentication/Authorization · Event-Driven Systems · Unit Testing · Code Reviews · Performance Optimization</td>
+  </tr>
+  <tr>
+    <td><b>Currently Exploring</b></td>
+    <td>LLM · RAG · AI Application Development · Advanced System Design</td>
+  </tr>
+</table>
 
 ## Featured Project
 
