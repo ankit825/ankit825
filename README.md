@@ -96,7 +96,6 @@ Working on enterprise customer-facing web applications using React, TypeScript a
 - Improving application performance and maintainability
 - Contributing to engineering quality through testing and CI/CD practices
 
-*High-level summary only — no confidential client code, internal architecture, or proprietary information is shared here.*
 
 ## Currently Learning
 
