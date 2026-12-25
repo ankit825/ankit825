@@ -99,7 +99,7 @@ Working on enterprise customer-facing web applications using React, TypeScript a
 
 ## Currently Learning
 
-🏗 High-Level Design (HLD) & distributed systems · 🧩 Low-Level Design (LLD), SOLID principles & design patterns · 📨 Event-driven architecture & reliable messaging · 🤖 Generative AI, LLM application patterns & RAG
+  🤖 Generative AI, LLM application patterns & RAG
 
 ## Let's Connect
 
